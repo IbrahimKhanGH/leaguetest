@@ -5,7 +5,7 @@ import "./App.css";
 function App() {
   const [searchText, setSearchText] = useState("");
   const [playerData, setPlayerData] = useState({});
-  const API_KEY = "RGAPI-REDACTED";
+  const API_KEY = "";
 
   function searchForPlayer(event) {
     // set up api call
